@@ -1,0 +1,63 @@
+.home-gallery-container {
+    display: flex; /* Flexbox to align text and gallery side by side */
+    justify-content: space-between; /* Space between the label and gallery */
+    align-items: center; /* Center vertically */
+    width: 80%; /* Take full width */
+    height: 600px; /* Fixed height */
+    margin: auto;
+    background: rgba(156, 200, 224, 0.48); /* Semi-transparent background */
+    padding: 20px;
+    border-radius: 10px;
+    position: relative; /* For arrow buttons positioning */
+    margin-bottom: 100px;
+    top:50px
+}
+
+.home-gallery-label {
+    flex-shrink: 0; /* Prevent shrinking of label */
+    color: white;
+    font-size: 48px; /* Larger font size for prominence */
+    font-weight: bold;
+    padding-right: 20px; /* Space between the label and image grid */
+    text-align: center; /* Center the text */
+}
+
+.image-grid {
+    display: grid; /* Use grid layout for images */
+    grid-template-columns: repeat(3, 1fr); /* 3 columns for images */
+    grid-template-rows: repeat(2, 1fr); /* 2 rows for images */
+    gap: 10px; /* Gap between images */
+    width: 70%; /* Gallery takes up 70% of the container */
+    height: 100%; /* Stretch to full height */
+    overflow: hidden; /* Hide overflow */
+}
+
+.arrow-btn {
+    position: absolute;
+    font-size: 36px;
+    background: rgba(0, 0, 0, 0.5);
+    border: none;
+    color: white;
+    cursor: pointer;
+    z-index: 2;
+    padding: 10px;
+    border-radius: 50%;
+    top: 50%; /* Center vertically */
+    transform: translateY(-50%);
+}
+
+.left-arrow {
+    left: -30px; /* Position the left arrow outside the container */
+}
+
+.right-arrow {
+    right: -30px; /* Position the right arrow outside the container */
+}
+
+.gallery-img {
+    width: 100%; /* Full width for each image */
+    height: 100%; /* Full height for each image */
+    border-radius: 8px;
+    background-color: #0000007b;
+    object-fit: cover; /* Cover the area while maintaining aspect ratio */
+}

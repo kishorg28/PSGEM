@@ -1,0 +1,107 @@
+.register-container {
+  display: flex;
+  height: 100vh;
+}
+
+/* Left section with the registration form */
+.left-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+  padding: 40px;
+  box-shadow: 5px 0 15px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+.register-form {
+  width: 100%;
+  max-width: 300px;
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #444;
+  text-align: left;
+}
+
+.input-field {
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.register-button {
+  padding: 10px;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+.or-text {
+  text-align: center;
+  margin: 10px 0;
+  font-size: 14px;
+  color: #888;
+}
+
+.social-login {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.social-button {
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 50%;
+  background-color: #ddd;
+  cursor: pointer;
+}
+
+.signin-text {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.signin-text a {
+  text-decoration: none;
+  color: #3498db;
+}
+
+/* Right section with the emblem */
+.right-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #f8f9fa;
+  padding: 20px;
+  text-align: center;
+}
+
+.emblem-image {
+  width: 200px;
+  margin-top: 10px;
+}
+.signin-link{
+  color: #3498db;
+  text-decoration: underline;
+  border: none;
+
+}

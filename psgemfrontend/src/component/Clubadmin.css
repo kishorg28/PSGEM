@@ -1,0 +1,87 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.clubadmin {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+.club-events-section,
+.club-guest-lecture-section,
+.club-workshop-section {
+  margin: 20px 0;
+}
+
+h2 {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.club-event-card {
+  display: flex;
+  align-items: center;
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin: 20px 0;
+  padding: 15px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  width: 80%;
+}
+
+.club-event-image {
+  width: 150px;
+  height: 150px;
+  border-radius: 8px;
+  object-fit: cover;
+  margin-right: 20px;
+}
+
+.club-event-details {
+  flex: 1;
+}
+
+.club-event-info {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.club-event-date,
+.club-event-location,
+.club-event-cost,
+.club-event-speaker {
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  color: #666;
+}
+
+.club-event-date i,
+.club-event-location i,
+.club-event-cost i,
+.club-event-speaker i {
+  margin-right: 8px;
+}
+
+.club-event-date {
+  color: #007bff;
+}
+
+.club-event-location {
+  color: #28a745;
+}
+
+.club-event-cost {
+  color: #ff0000;
+}
+
+.club-guest-lecture-card .club-event-image,
+.club-workshop-card .club-event-image {
+  width: 100px;
+  height: 130px;
+}

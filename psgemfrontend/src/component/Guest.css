@@ -1,0 +1,158 @@
+/* Base Styles */
+.guest-lecture-card {
+    display: flex;
+    flex-direction: column;
+    background-color: whitesmoke;
+    border-radius: 8px;
+    box-shadow: 0px 4px 8px 3px rgba(0, 0, 0, 0.1);
+    margin: 20px;
+    padding: 20px;
+    max-width: 600px;
+    position: relative;
+    transition: all 0.3s ease;
+}
+  
+.guest-lecture-image {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+  
+.guest-lecture-details {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+  
+.guest-lecture-title {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+  
+.guest-lecture-description {
+    margin: 10px 0;
+    color: #666;
+}
+  
+/* Guest lecture info (date, speaker, location) */
+.guest-lecture-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+  
+/* Remove bullet points */
+.guest-lecture-info ul {
+    list-style: none;
+    padding: 0;
+}
+  
+/* Customize font style for date, speaker, location */
+.guest-lecture-info li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    font-size: 1rem;  /* Adjust the font size */
+    font-family: 'Arial', sans-serif; /* Change the font style */
+    color: #333; /* Set a dark color */
+}
+  
+/* Style the Register button */
+.register-btn {
+    background-color: #007bff;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
+    width: 160px;
+    height: 45px;
+    transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+    font-size: 1.1rem; /* Adjust font size */
+    font-weight: bold; /* Bold font */
+    box-shadow: 0px 4px 12px rgba(0, 123, 255, 0.5); /* Add box-shadow */
+}
+
+/* Hover effect for the Register button */
+.register-btn:hover {
+    background-color: #0056b3;
+    transform: translateY(-5px);
+    box-shadow: 0px 6px 16px rgba(0, 123, 255, 0.7); /* Stronger shadow on hover */
+}
+  
+/* For larger screens (laptop or wider) */
+@media (min-width: 1024px) {
+    .guest-lecture-card {
+        flex-direction: row; /* Arrange image and content side-by-side */
+        max-width: 100%; /* Allow full width of the container */
+    }
+  
+    .guest-lecture-image {
+        width: 300px;
+        height: 200px;
+        margin-right: 20px;
+    }
+  
+    .guest-lecture-details {
+        flex: 1; /* Take the remaining space */
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+  
+    .register-btn {
+        position: absolute;
+        right: 20px;
+        bottom: 20px;
+        width: 160px;
+        height: 45px;
+    }
+}
+  
+/* Mobile-specific styles */
+@media (max-width: 768px) {
+    .guest-lecture-card {
+        flex-direction: column;
+        max-width: 100%;
+        margin: 10px;
+        padding: 15px;
+    }
+  
+    .guest-lecture-title {
+        font-size: 1.3rem;
+    }
+  
+    .register-btn {
+        position: static;
+        margin-top: 15px;
+        width: 100%;
+    }
+}
+  
+@media (max-width: 576px) {
+    .guest-lecture-card {
+        margin: 5px;
+        padding: 10px;
+    }
+  
+    .guest-lecture-title {
+        font-size: 1.2rem;
+    }
+  
+    .register-btn {
+        width: 100%;
+        padding: 8px 10px;
+    }
+  
+    .info-icon {
+        width: 16px;
+        height: 16px;
+    }
+}

@@ -1,0 +1,293 @@
+.club-card-container {
+    width: 100%;
+    max-width: 100%;
+    margin: auto;
+    overflow: hidden;
+    
+  }
+  
+  .club-card-header {
+    position: relative;
+    width: 100%;
+    height: 200px;
+  }
+  
+  .background-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  
+  .club-card-body {
+    display: flex;
+    padding: 20px;
+    background-color: #fff;
+  }
+  
+  .club-info {
+    display: flex;
+    width: 100%;
+    align-items: center;
+  }
+  
+  .club-logo {
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    margin-right: 20px;
+    background-color: #ccc; /* Placeholder background if no image is provided */
+  }
+  
+  .club-details {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .club-name {
+    margin: 0;
+    font-size: 26px;
+    font-weight: bold;
+  }
+  
+  .college-name {
+    margin: 5px 0;
+    font-size: 16px;
+    color: rgb(1, 1, 1);
+  }
+  
+  .member-info {
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+    margin: 10px 0;
+  }
+  
+  .member-icon {
+    font-size: 24px;
+    margin-right: 8px;
+  }
+  
+  .member-count1 {
+    font-size: 16px;
+    color: #555;
+  }
+  
+  .club-description {
+    margin: 0;
+    font-size: 14px;
+    color: #666;
+  }
+  
+
+
+
+/*style for details of the club members*/
+
+
+  .image-text-card-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 70px; /* Adds space between the two rows */
+    margin-top: 100px; /* Add some space between club card and image-text card */
+    margin-bottom: 200px;
+  }
+  
+  .image-text-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 700px;
+    height: 250px;
+    background-color: #2772b49c; /* Light blue background color */
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .reverse {
+    flex-direction: row-reverse;
+  }
+  
+  .text-section {
+    color: #fff;
+    font-weight: bold;
+    margin-top: 2px; 
+  }
+  .text-section h2{
+    color: black;
+
+  }
+  
+  .image-section {
+    width: 300px;
+    height: 300px;
+    border-radius: 15px;
+    overflow: hidden;
+    margin-bottom: 35px;
+    margin-right: 1px;
+  }
+  
+  .image-section img {
+    width: 100%;
+    height: 100%;
+    border-radius: 15px;
+  }
+  
+  @media (max-width: 768px) {
+    .image-text-card {
+      flex-direction: column;
+      height: auto;
+    }
+  
+    .reverse {
+      flex-direction: column;
+    }
+  
+    .image-section {
+      width: 100%;
+      height: auto;
+      margin-bottom: 20px;
+    }
+  }
+  
+
+
+/*style for wing details*/
+.wings-detail{
+  background-color: #6ab3f4c0;
+  overflow-x: auto;
+  align-content: center;
+  align-items: center;
+  margin-bottom: 150px;
+
+}
+.wing-head{
+  width: fit-content;
+  padding: 10px;
+  background-color: white;
+  border-radius: 15px;
+  text-align: center;
+  font-weight: bold;
+  margin-left: 45%;
+  margin-top: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.card-container {
+  margin-top: 50px;
+  width: 250px;
+  height: 350px;
+  perspective: 1000px;
+  margin: 40px;
+  color: white;
+}
+.card-grid{
+  display: inline-flex;
+  margin:40px
+  
+}
+.card{
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 0.6s;
+}
+
+.card-front, .card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  background-size: cover; /* Ensures background image covers entire card */
+  background-position: center;
+  border-radius: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  font-weight: bold;
+
+  
+}
+.card-front {
+  display: flex; /* Use flexbox for alignment */
+  flex-direction: column; /* Arrange children in a column */
+  justify-content: flex-end; /* Push content to the bottom */
+  align-items: center; /* Center horizontally */
+}
+
+.card-front h2 {
+  width: fit-content;
+  padding: 8px;
+  background-color: #233944b4;
+  border-radius: 10px;
+  margin-bottom: 15px; /* Adds some space at the bottom */
+  font-size: 20px;
+  color: white;
+}
+.card-back {
+  transform: rotateY(180deg);
+  display: flex; /* Use flexbox for alignment */
+  flex-direction: column; /* Arrange children in a column */
+  justify-content: space-between; /* Center vertically */
+  align-items: center; /* Center horizontally */
+  color: white; /* Set text color */
+}
+
+.card-back h3 {
+  width: fit-content;
+  padding: 8px;
+  background-color: rgba(35, 57, 68, 0.481); /* Adjusting transparency */
+  border-radius: 10px;
+  margin-left: 10px;
+  font-size: 22px; /* Adjust font size */
+  text-align: center;
+}
+
+.headname{
+  font-size: 18px;
+  color: white;
+  margin-left: 15px;
+  margin-top: 10px;
+  border-radius: 5px;
+  background-color: #0606068a;
+  text-align: center;
+}
+
+.member-info {
+  display: flex;
+  font-size: 16px;
+  margin-left: 15px;
+}
+
+.member-icon {
+  font-size: 24px;
+  margin-right: 8px;
+}
+
+.member-count {
+  font-size: 16px;
+  color: white;
+}
+
+.card-back-description {
+  margin-top: 10px;
+  font-size: 12px;
+  text-align: justify;
+  padding: 5px;
+  color: white;
+  margin: 5px;
+  border-radius: 5px;
+  background-color: #0606068a;
+
+}
+
+.card.flipped .card-front {
+  transform: rotateY(180deg);
+  transition: transform 2s;
+}
+
+.card.flipped .card-back {
+  transform: rotateY(360deg);
+  transition: transform 2s;
+}
+

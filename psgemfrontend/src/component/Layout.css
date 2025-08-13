@@ -1,0 +1,20 @@
+/* Main content layout */
+.main-content {
+  margin-left: 250px; /* Default sidebar open state */
+  margin-top: 60px; /* Space for the header */
+  transition: margin-left 0.3s ease;
+  height: calc(100vh - 60px); /* Adjust height based on the header */
+  overflow-y: auto;
+}
+
+/* When the sidebar is closed */
+.main-content.sidebar-closed {
+  margin-left: 60px; /* Sidebar closed state */
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .main-content {
+    margin-left: 60px; /* Adjust for smaller screens */
+  }
+}

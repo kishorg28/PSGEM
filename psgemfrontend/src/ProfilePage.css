@@ -1,0 +1,93 @@
+/* Center the profile card and set background color */
+.profile-container {
+    width: 400px;
+    height: auto;
+    background-color: #f0f0f0;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+    margin: 0 auto; /* Center the container */
+    align-items: center;
+    margin-top: 30px;
+  }
+  
+  /* Profile header with centered text */
+  .profile-header {
+    text-align: center;
+    padding-bottom: 20px;
+  }
+  
+  .profile-header h2 {
+    font-size: 24px;
+    color: #333;
+  }
+  
+  /* Profile image section */
+  .profile-image-section {
+    position: relative;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  .profile-image {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+  
+  .camera-icon {
+    position: absolute;
+    bottom: 0;
+    right: 35%;
+    background-color: white;
+    padding: 5px;
+    border-radius: 50%;
+    font-size: 20px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Info items */
+  .profile-info {
+    margin-top: 20px;
+  }
+  
+  .info-item {
+    display: flex;
+    align-items: center;
+    margin: 15px 0;
+  }
+  
+  .icon {
+    font-size: 24px;
+    margin-right: 10px;
+  }
+  
+  .info-item p {
+    margin: 0;
+    font-size: 14px;
+    color: gray;
+  }
+  
+  .info-item h4 {
+    margin: 0;
+    font-size: 18px;
+  }
+  
+  .edit-icon {
+    margin-left: auto;
+    cursor: pointer;
+    font-size: 18px;
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    margin-left: auto;
+  }
+  .icon {
+    width: 24px;
+    height: 24px;
+    margin-right: 10px;
+  }
+  
+  
+  

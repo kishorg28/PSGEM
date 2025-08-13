@@ -1,0 +1,31 @@
+/* Footer.css */
+.footer {
+    background-color: #4A90E2; /* Blue background */
+    color: white; /* White text */
+    padding: 20px; /* Add padding to the entire footer */
+    width: 100%;
+    bottom: 0;
+    left: 0;
+  }
+  
+  .footer-content {
+    text-align: left; /* Left align all the text */
+    margin-left: 20px; /* Adjust this value as needed for spacing */
+  }
+  
+  .footer h2 {
+    margin: 0 0 10px 0; /* Add bottom margin to space the title */
+    font-size: 24px; /* Adjust the font size if needed */
+  }
+  
+  .footer p {
+    margin: 5px 0; /* Add space between the paragraphs */
+  }
+  
+  .footer p:last-of-type {
+    margin-top: 20px; /* Space before the copyright */
+    font-size: 14px; /* Make copyright text smaller */
+    align-content: last baseline;
+    text-align: center;
+  }
+  

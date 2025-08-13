@@ -1,0 +1,73 @@
+.sidebar {
+  height: calc(100vh - 60px); /* Sidebar height reduced by the header's height */
+  background-color: #49A8F8;
+  color: white;
+  transition: all 0.3s ease;
+  overflow-y: auto;
+  position: fixed;
+  top: 60px; /* Adjusted to start below the header */
+  left: 0;
+}
+
+.sidebar.open {
+  width: 250px; /* Sidebar width when open */
+}
+
+.sidebar.closed {
+  width: 60px; /* Sidebar width when closed */
+}
+
+.hamburger-icon {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 24px;
+  cursor: pointer;
+  margin: 10px 0;
+  padding-left: 15px;
+  display: block;
+}
+
+.nav-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.nav-links li {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  border-bottom: #0056b3 1px solid;
+
+}
+
+.nav-links li:hover {
+  background-color: #0056b3;
+}
+
+.icon {
+  font-size: 24px;
+  width: 25px;
+  height: 25px;
+  display: block;
+  color: white;
+  margin-right: 15px; /* Space between icon and text */
+  margin-top: 5px;
+  margin-bottom: 5px;
+
+
+}
+
+.icon-text {
+  font-size: 16px;
+  white-space: nowrap; /* Prevent text from wrapping */
+  color: white;
+  transition: opacity 0.3s ease;
+}
+
+.sidebar.closed .icon-text {
+  display: none; /* Hide the text when sidebar is collapsed */
+}
